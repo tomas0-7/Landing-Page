@@ -31,7 +31,7 @@ nav a{margin-left:14px;text-decoration:none;color:var(--muted)}
 .hero-overlay{background:linear-gradient(180deg, rgba(0,0,0,0.25), rgba(0,0,0,0.1));padding:48px 0}
 .hero h2{margin:0;font-size:2rem}
 .lead{margin:12px 0 18px;color:rgba(255,255,255,0.9)}
-.btn{display:inline-block;background:var(--accent);color:#fff;padding:10px 14px;border-radius:8px;text-decoration:none;transition:transform .2s ease,box-shadow .2s ease}
+.btn{display:inline-block;background:var(--accent);color:#f8eded;padding:10px 14px;border-radius:8px;text-decoration:none;transition:transform .2s ease,box-shadow .2s ease}
 .btn:hover{transform:translateY(-2px);box-shadow:0 14px 28px rgba(124,58,237,0.24)}
 
 
